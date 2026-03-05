@@ -1,0 +1,36 @@
+# Casos de Teste
+
+## Caso de teste 1 — Login com dados válidos
+
+Passos:
+1. Acessar o site saucedemo.com
+2. Inserir usuário válido
+3. Inserir senha válida
+4. Clicar no botão Login
+
+Resultado esperado:
+Usuário deve acessar a página de produtos.
+
+---
+
+## Caso de teste 2 — Login com senha inválida
+
+Passos:
+1. Acessar o site
+2. Inserir usuário correto
+3. Inserir senha incorreta
+4. Clicar em Login
+
+Resultado esperado:
+Sistema deve mostrar mensagem de erro.
+
+---
+
+## Caso de teste 3 — Adicionar produto ao carrinho
+
+Passos:
+1. Fazer login no sistema
+2. Clicar no botão "Add to cart" em um produto
+
+Resultado esperado:
+Produto deve aparecer no carrinho.

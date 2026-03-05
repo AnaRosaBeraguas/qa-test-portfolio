@@ -1,0 +1,21 @@
+# Relatório de Bug
+
+Título: Mensagem de erro no login não é clara para o usuário
+
+Severidade: Baixa
+
+Passos para reproduzir:
+1. Acessar o site saucedemo.com
+2. Inserir usuário válido
+3. Inserir senha incorreta
+4. Clicar em Login
+
+Resultado atual:
+O sistema mostra uma mensagem de erro genérica.
+
+Resultado esperado:
+O sistema poderia informar claramente que a senha está incorreta para ajudar o usuário.
+
+Ambiente:
+Google Chrome
+Windows

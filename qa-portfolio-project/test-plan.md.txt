@@ -1,0 +1,15 @@
+# Plano de Testes
+
+Projeto: Testes funcionais no SauceDemo
+
+Objetivo:
+Validar as funcionalidades principais do sistema de e-commerce.
+
+Tipo de teste:
+Teste manual funcional
+
+Funcionalidades testadas:
+- Login
+- Listagem de produtos
+- Carrinho de compras
+- Checkout
